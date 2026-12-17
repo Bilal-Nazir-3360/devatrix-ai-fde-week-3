@@ -4,4 +4,4 @@ venv/
 __pycache__/
 .pytest_cache/
 *.pyc
-"@ | Out-File -Encoding utf8 .gitignore
+"@ | Out-File -Encoding utf8 .gitignoredata/saved_tickets.json
