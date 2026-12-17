@@ -1,0 +1,14 @@
+[
+  {"product_id": "PRD-001", "name": "Wireless Mouse", "category": "accessories", "stock_quantity": 45},
+  {"product_id": "PRD-002", "name": "Mechanical Keyboard", "category": "accessories", "stock_quantity": 12},
+  {"product_id": "PRD-003", "name": "USB-C Hub", "category": "accessories", "stock_quantity": 0},
+  {"product_id": "PRD-004", "name": "Laptop Stand", "category": "office", "stock_quantity": 30},
+  {"product_id": "PRD-005", "name": "Noise-Cancelling Headphones", "category": "audio", "stock_quantity": 8},
+  {"product_id": "PRD-006", "name": "Webcam 1080p", "category": "video", "stock_quantity": 0},
+  {"product_id": "PRD-007", "name": "Bluetooth Speaker", "category": "audio", "stock_quantity": 25},
+  {"product_id": "PRD-008", "name": "Phone Charger 30W", "category": "power", "stock_quantity": 100},
+  {"product_id": "PRD-009", "name": "Portable SSD 500GB", "category": "storage", "stock_quantity": 5},
+  {"product_id": "PRD-010", "name": "LED Desk Lamp", "category": "office", "stock_quantity": 18},
+  {"product_id": "PRD-011", "name": "Ergonomic Chair", "category": "furniture", "stock_quantity": 3},
+  {"product_id": "PRD-012", "name": "Monitor 24 inch", "category": "displays", "stock_quantity": 14}
+]
