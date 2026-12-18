@@ -96,9 +96,9 @@ The tool list is fixed in `TOOL_FUNCTIONS` (tools.py) and `TOOL_DECLARATIONS` (a
 
 Demo transcript: `docs/demo_output.txt`.
 
-## Problems I hit and how I handled them
+## Problems and design decisions
 
-| Problem | How I handled it |
+| Problem or decision | How I handled it |
 |---|---|
 | The model `gemini-2.5-flash` returned **404** (no longer available to new users) | Made the model name configurable with `GEMINI_MODEL` in `.env` and switched to `gemini-3.5-flash-lite` |
 | Google returned **503 UNAVAILABLE** (high demand) during runs | `agent.py` retries a busy server twice, then stops safely with a clear message instead of crashing |
@@ -121,7 +121,8 @@ The final test runs (20 requests, 26 automated tests) had no failures.
 
 ## References and originality
 
-Own implementation. References used: Gemini API function calling documentation, the `google-genai` Python SDK README (https://github.com/googleapis/python-genai), and the Devatrix Week 3 brief. Data is fully synthetic and created for this project.
+Implemented by me for this assignment. I used an AI assistant for step-by-step guidance while learning and building, and I ran and tested everything myself. References used: Gemini API function calling documentation, the `google-genai` Python SDK README (https://github.com/googleapis/python-genai), and the Devatrix Week 3 brief. Data is fully synthetic and created for this project.
+
 ## Sample output
 
     > python src\agent.py "Check order ORD-9999"
