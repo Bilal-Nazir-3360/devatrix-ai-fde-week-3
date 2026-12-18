@@ -122,3 +122,17 @@ The final test runs (20 requests, 26 automated tests) had no failures.
 ## References and originality
 
 Own implementation. References used: Gemini API function calling documentation, the `google-genai` Python SDK README (https://github.com/googleapis/python-genai), and the Devatrix Week 3 brief. Data is fully synthetic and created for this project.
+## Sample output
+
+    > python src\agent.py "Check order ORD-9999"
+    TOOL: check_order {'order_id': 'ORD-9999'}
+    RESULT: {'ok': False, 'error': 'Order ORD-9999 not found'}
+    ANSWER: Stopped: Order ORD-9999 not found
+    STOPPED: True
+
+    > python src\main.py "Order ORD-1011 has not arrived. Please draft a late delivery ticket."
+    DRAFT (not saved): {'order_id': 'ORD-1011', 'issue_type': 'late_delivery', ... 'state': 'DRAFT - not saved'}
+    Save this ticket? y = save, n = discard: n
+    Not confirmed. Ticket was NOT saved.
+
+More runs (lookups, the 2-call limit, a bypass attempt, a confirmed save) are in `docs/demo_output.txt`.
